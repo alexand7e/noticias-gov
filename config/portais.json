@@ -1,0 +1,149 @@
+[
+  {
+    "id": "portal_central",
+    "nome": "Portal Central PI.GOV",
+    "url": "https://www.pi.gov.br/posts/",
+    "tipo": "central"
+  },
+  {
+    "id": "seduc",
+    "nome": "SEDUC",
+    "url": "https://seduc.pi.gov.br/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "sefaz",
+    "nome": "SEFAZ",
+    "url": "https://portal.sefaz.pi.gov.br/noticias",
+    "tipo": "portal"
+  },
+  {
+    "id": "ssp",
+    "nome": "SSP",
+    "url": "https://www.ssp.pi.gov.br/categoria/noticias/",
+    "tipo": "portal",
+    "api_url": "https://www.ssp.pi.gov.br/wp-json/wp/v2/posts?per_page=100&categories=1"
+  },
+  {
+    "id": "seinfra",
+    "nome": "SEINFRA",
+    "url": "http://www.seinfra.pi.gov.br/noticias.php",
+    "tipo": "portal"
+  },
+  {
+    "id": "semarh",
+    "nome": "SEMARH",
+    "url": "https://www.semarh.pi.gov.br/noticias",
+    "tipo": "portal"
+  },
+  {
+    "id": "setrans",
+    "nome": "SETRANS",
+    "url": "http://www.setrans.pi.gov.br/noticias.php",
+    "tipo": "portal"
+  },
+  {
+    "id": "seplan",
+    "nome": "SEPLAN",
+    "url": "https://www.seplan.pi.gov.br/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "sead",
+    "nome": "SEAD",
+    "url": "https://www.sead.pi.gov.br/categoria/noticias",
+    "tipo": "portal",
+    "api_url": "https://www.sead.pi.gov.br/wp-json/wp/v2/posts?per_page=100"
+  },
+  {
+    "id": "segov",
+    "nome": "SEGOV",
+    "url": "https://www.segov.pi.gov.br/categoria/noticias",
+    "tipo": "portal",
+    "api_url": "https://www.segov.pi.gov.br/wp-json/wp/v2/posts?per_page=100"
+  },
+  {
+    "id": "setre",
+    "nome": "SETRE",
+    "url": "https://www.setre.pi.gov.br/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "secult",
+    "nome": "SECULT",
+    "url": "http://www.cultura.pi.gov.br/categoria/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "setur",
+    "nome": "SETUR",
+    "url": "https://turismo.pi.gov.br/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "pge",
+    "nome": "PGE",
+    "url": "https://www.pge.pi.gov.br/category/imprensa/",
+    "tipo": "portal"
+  },
+  {
+    "id": "pm",
+    "nome": "PM-PI",
+    "url": "https://www.pm.pi.gov.br/noticias.php",
+    "tipo": "portal"
+  },
+  {
+    "id": "cbm",
+    "nome": "CBM-PI",
+    "url": "http://www.cbm.pi.gov.br/noticias.php",
+    "tipo": "portal"
+  },
+  {
+    "id": "tcepi",
+    "nome": "TCE-PI",
+    "url": "https://www.tcepi.tc.br/publicacoes/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "alepi",
+    "nome": "ALEPI",
+    "url": "https://www.al.pi.leg.br/comunicacao/noticias",
+    "tipo": "portal"
+  },
+  {
+    "id": "fapepi",
+    "nome": "FAPEPI",
+    "url": "https://www.fapepi.pi.gov.br/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "uespi",
+    "nome": "UESPI",
+    "url": "https://uespi.br/uespi/",
+    "tipo": "portal"
+  },
+  {
+    "id": "hemopi",
+    "nome": "HEMOPI",
+    "url": "https://www.hemopi.pi.gov.br/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "emater",
+    "nome": "EMATER-PI",
+    "url": "http://www.emater.pi.gov.br/noticias.php",
+    "tipo": "portal"
+  },
+  {
+    "id": "interpi",
+    "nome": "INTERPI",
+    "url": "https://interpi.pi.gov.br/noticias/",
+    "tipo": "portal"
+  },
+  {
+    "id": "pidigital",
+    "nome": "PI Digital",
+    "url": "https://pidigital.pi.gov.br/",
+    "tipo": "portal"
+  }
+]
